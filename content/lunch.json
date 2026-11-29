@@ -15,72 +15,60 @@
   },
   "items": [
     {
-      "cmsId": "8a188fb7-6556-4093-b044-7ed91758fbf4",
-      "name": "ПИЛЕШКА СУПА",
-      "image": "/images/menu/mwqfo48p-ot5r4090.jpg",
+      "cmsId": "3e3da101-c890-49aa-8bb0-9bafef67750a",
+      "name": "Крем супа от тиква",
+      "image": "/images/menu/mx1mkw2j-i3jjsdoa.jpg",
       "variants": [
         {
-          "cmsId": "64f4fc54-2217-4c55-93a5-a3970f456bf9",
+          "cmsId": "21dd1492-4bb5-4b24-94be-3675f5ddb9d3",
           "label": "0,300",
           "price": "2,50",
           "available": true
         }
       ],
-      "available": true,
+      "available": false,
       "featured": false
     },
     {
-      "cmsId": "a324c5ba-28dd-43d9-97f4-022338226f59",
-      "name": "ПИЦА КАПРИЧОЗА",
-      "image": "/images/menu/mwqfp0qs-7o4tm00y.jpg",
+      "cmsId": "65225a5c-e264-4dbe-b971-c4820d22cff3",
+      "name": "Омлет по избор с гарнитура домати и краставици",
+      "image": "/images/menu/mx1mmq8j-4rx3ygif.jpg",
       "variants": [
         {
-          "cmsId": "1883c492-70b6-47d8-aca6-270cda727897",
-          "label": "26СМ МАЛКА",
+          "cmsId": "70a53a4f-259d-43f0-98e2-9ea35835fe50",
+          "label": "0,400",
+          "price": "5,00",
+          "available": false
+        }
+      ],
+      "available": false,
+      "featured": false
+    },
+    {
+      "cmsId": "1f4dc7ca-93a3-4c8e-87d2-33908fb35f5f",
+      "name": "Хрупкави пилешки филенца с гарнитура домати и краставици +чеснов сос",
+      "image": "/images/menu/mx1mo0dj-kzkje08s.png",
+      "variants": [
+        {
+          "cmsId": "b630ffd3-0105-487c-8dd2-e18102b30679",
+          "label": "0,400",
           "price": "6,80",
-          "available": true
+          "available": false
         }
       ],
       "available": true,
       "featured": false
     },
     {
-      "cmsId": "0ef3f3f9-9047-4792-8579-03b54741e5ef",
-      "name": "САЛАТА СЪС СПАНАК ",
-      "image": "/images/menu/mwqfsa5h-awrgpgxi.jpg",
+      "cmsId": "4acbcd4a-dcc8-4240-98b6-89ca867f0e55",
+      "name": "Бисквитена торта ",
+      "image": "/images/menu/mx1mp3ty-r2kttyz9.jpg",
       "variants": [
         {
-          "cmsId": "1874eadd-196b-47a2-8067-f622def4d2a3",
-          "label": "0,300",
-          "price": "3,50",
-          "available": true
-        },
-        {
-          "cmsId": "2e67d852-7306-4cec-9210-774592fa0828",
-          "label": "0,300",
-          "price": "3,50",
-          "available": true
-        },
-        {
-          "cmsId": "d36b3494-34b7-472c-a281-dc5398bba365",
-          "label": "300",
-          "price": "2,50",
-          "available": true
-        }
-      ],
-      "available": true,
-      "featured": false
-    },
-    {
-      "cmsId": "8faab385-1059-4e6a-82b2-e543cbbee0a5",
-      "name": "ПАЛАЧИНКА С ШОКОЛАД 1 БР",
-      "image": "/images/menu/mwqfzgai-skvdwyut.webp",
-      "variants": [
-        {
-          "cmsId": "ca3b5258-8e1c-40ff-b018-cdc5f1572db0",
-          "label": "1,80",
-          "price": "2,00",
-          "available": true
+          "cmsId": "5a84787c-82d4-47c2-b6d6-3341f84d4ef2",
+          "label": "0,200",
+          "price": "2,20",
+          "available": false
         }
       ],
       "available": true,
