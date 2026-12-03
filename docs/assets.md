@@ -57,3 +57,7 @@ Use case: stylized-concept.
 Asset type: standalone horizontal raster icon atlas for restaurant feature cards.
 Input image: supplied four-feature screenshot is a hand-drawn line style reference only, not an edit target.
 Create an evenly spaced horizontal atlas of exactly FOUR individual charcoal-colored hand-drawn outline icons on perfectly plain uniform warm cream #f8f5ec background. Wide landscape, desired 1536x384 or similar. Left to right: 1) a wood-fired domed pizza oven with an arched opening and small chimney, 2) a steaming bowl of pasta, 3) a round charcoal barbecue on legs with grill and a hint of flame, 4) a martini cocktail glass with garnish. Thin elegant imperfect pen lines like the supplied reference. Each icon centered in its equal-width cell, with generous padding, comparable visual scale, all fully contained and clearly separated. No overlap, no labels, no text, no shading, no background decorations, no dividers, no UI, no border, no watermark. Original decorative icon artwork.
+
+## Home page event poster — 2026-12-03
+
+`public/images/events/nova-godina-2027.webp` (1024 × 1536) is the restaurant's own New Year's Eve 2027 poster, supplied by the owner and used unchanged. It is shown beside the event details in `content/event.ts` and opens full size when tapped.

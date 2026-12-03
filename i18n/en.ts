@@ -576,4 +576,28 @@ export const en = {
   'Доставка {fee} · безплатна при поръчка от {free} · минимална поръчка {minimum}':
     'Delivery {fee} · free on orders from {free} · minimum order {minimum}',
   'Зони за доставка': 'Delivery zones',
+
+  // Home page event (content/event.ts).
+  'Афиш на новогодишната вечер в Пицария Лучиано: 31 декември, старт 20:00, куверт 65 € на човек, жива музика и празнично меню':
+    "Poster for New Year's Eve at Pizzeria Luchiano: 31 December, from 20:00, €65 per person, live music and a festive menu",
+  '31 ДЕКЕМВРИ · НОВОГОДИШНА ВЕЧЕР': "31 DECEMBER · NEW YEAR'S EVE",
+  'Посрещнете 2027': 'Ring in 2027',
+  'при нас.': 'with us.',
+  'Празнична вечер с вкус, жива музика и настроение. Музикална програма, новогодишна томбола с награди, танци и баница с късмети.':
+    "A festive evening of good food, live music and high spirits. A music programme, a New Year's raffle with prizes, dancing and the traditional fortune banitsa.",
+  Старт: 'Starts',
+  '20:00 ч.': '20:00',
+  Куверт: 'Cover',
+  '65 €': '€65',
+  '/ човек': '/ person',
+  Музика: 'Music',
+  'На живо': 'Live',
+  'Welcome drink: чаша шампанско': 'Welcome drink: a glass of champagne',
+  'Празнично меню с основно по избор': 'Festive menu with a choice of main course',
+  'Ракия, безалкохолно и минерална вода': 'Rakia, a soft drink and mineral water',
+  'Чаша шампанско след полунощ': 'A glass of champagne after midnight',
+  'НОВА ГОДИНА 2027 · ЗАПАЗЕТЕ МАСА': 'NEW YEAR 2027 · BOOK A TABLE',
+  'НОВОГОДИШНА ВЕЧЕР': "NEW YEAR'S EVE",
+  'ЗАПАЗИ МАСА →': 'BOOK A TABLE →',
+  'Виж афиша': 'View poster',
 };

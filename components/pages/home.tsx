@@ -7,6 +7,11 @@ import Image from 'next/image';
 import { FeaturedDishes } from '@/components/menu/featured-dishes';
 import { Location } from '@/components/site/location';
 import { Features } from '@/components/site/features';
+import { FeaturedEventSection } from '@/components/site/featured-event';
+import { EventGate } from '@/components/site/event-gate';
+import { featuredEvent } from '@/content/event';
+import { eventIsVisible } from '@/lib/event';
+import { sofiaDateTime } from '@/lib/order';
 export function pageMetadata(locale: Locale): Metadata {
   const meta = { alternates: { canonical: '/' } };
   return localizedMetadata(meta, locale);
@@ -16,6 +21,18 @@ import { ArrowUpRight, MapPin, Clock, ArrowRight } from 'lucide-react';
 
 export default function Home({ locale = 'bg' }: { locale?: Locale }) {
   const t = getTranslator(locale);
+  const event = eventIsVisible(featuredEvent, sofiaDateTime().date) ? featuredEvent : null;
+  const stamp = (
+    <div className="hero-stamp">
+      <span>{t('ПИЦА ОТ ПЕЩТА')}</span>
+      <b>
+        {t('Buon')}
+        <br />
+        <i>{t('appetito!')}</i>
+      </b>
+      <span>{t('С ЛЮБОВ ОТ ЛУЧИАНО')}</span>
+    </div>
+  );
   return (
     <main id="main">
       <section className="hero wrap">
@@ -64,17 +81,22 @@ export default function Home({ locale = 'bg' }: { locale?: Locale }) {
             loading="eager"
             fetchPriority="high"
           />
-          <div className="hero-stamp">
-            <span>{t('ПИЦА ОТ ПЕЩТА')}</span>
-            <b>
-              {t('Buon')}
-              <br />
-              <i>{t('appetito!')}</i>
-            </b>
-            <span>{t('С ЛЮБОВ ОТ ЛУЧИАНО')}</span>
-          </div>
+          {event ?
+            <EventGate fallback={stamp}>
+              <a className="hero-stamp hero-stamp-event" href={'#' + event.id}>
+                <span>{t(event.stamp.top)}</span>
+                <b>{t(event.stamp.main)}</b>
+                <span>{t(event.stamp.bottom)}</span>
+              </a>
+            </EventGate>
+          : stamp}
         </div>
       </section>
+      {event && (
+        <EventGate>
+          <FeaturedEventSection event={event} locale={locale} />
+        </EventGate>
+      )}
       <IngredientBanner locale={locale} />
       <LunchMenu preview />
       <section className="section wrap intro">

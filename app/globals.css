@@ -123,8 +123,20 @@ p {
   font-size: 12px;
   letter-spacing: 0.15em;
 }
-.topline span {
-  font-size: 12px;
+.topline-event {
+  color: #f0d895;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.topline-event:hover {
+  color: #fffaf1;
+}
+.topline-event span {
+  /* Inline blocks keep the stars out of the link's underline. */
+  display: inline-block;
+  margin-inline: 9px;
+  font-size: 10px;
 }
 .site-header {
   position: sticky;
@@ -294,6 +306,187 @@ p {
   margin: 9px 0;
   font-weight: 500;
 }
+/* While an event is on, the stamp links to its section. */
+.hero-stamp-event {
+  transition: transform 0.2s;
+}
+.hero-stamp-event:hover {
+  transform: rotate(-12deg) scale(1.05);
+}
+.hero-stamp.hero-stamp-event b {
+  margin: 5px 0;
+  font-size: 40px;
+  letter-spacing: 0;
+}
+
+/* Home page event: the restaurant's poster beside the key details as text. */
+.event-section {
+  --gold: #e5c372;
+  --gold-line: #5a4a2a;
+  border-block: 1px solid var(--gold-line);
+  background: radial-gradient(ellipse 60% 70% at 35% 50%, #3a2f1655, transparent 70%), #151611;
+}
+.event-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 520px);
+  justify-content: center;
+  align-items: center;
+  gap: 72px;
+  padding-block: 88px;
+}
+.event-poster {
+  position: relative;
+  display: block;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 1px #c9a45c66,
+    0 30px 80px #000a,
+    0 0 120px #d4a44a22;
+  transform: rotate(-1.5deg);
+  transition: transform 0.3s;
+}
+.event-poster:hover {
+  transform: none;
+}
+.event-poster img {
+  width: 100%;
+  height: auto;
+}
+.event-poster-zoom {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #000b;
+  color: var(--foreground);
+  font-size: 12px;
+}
+.event-section .eyebrow {
+  color: var(--gold);
+}
+.event-section .eyebrow > span {
+  background: var(--gold);
+}
+.event-section h2 {
+  margin-top: 22px;
+}
+.event-section h2 em {
+  color: var(--gold);
+}
+.event-description {
+  margin-top: 22px;
+  line-height: 1.85;
+  color: #d9d4c4;
+}
+.event-facts {
+  display: flex;
+  margin: 32px 0 0;
+  border: 1px solid var(--gold-line);
+  border-radius: 6px;
+}
+.event-facts > div {
+  flex: 1;
+  padding: 14px 18px;
+}
+.event-facts > div + div {
+  border-left: 1px solid var(--gold-line);
+}
+.event-facts dt {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.event-facts dd {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 26px;
+  white-space: nowrap;
+}
+.event-facts small {
+  font-size: 0.6em;
+  color: var(--muted-foreground);
+}
+.event-highlights {
+  display: grid;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d9d4c4;
+}
+.event-highlights li {
+  display: flex;
+  gap: 8px;
+}
+.event-highlights li::before {
+  content: '✦';
+  content: '✦' / '';
+  flex-shrink: 0;
+  color: var(--gold);
+  font-size: 11px;
+  line-height: 2.1;
+}
+.event-section .actions {
+  margin-top: 32px;
+}
+@media (max-width: 1150px) {
+  .event-inner {
+    gap: 48px;
+  }
+  .event-facts > div {
+    padding: 12px 14px;
+  }
+  .event-facts dd {
+    font-size: 22px;
+  }
+}
+@media (max-width: 900px) {
+  .event-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-block: 56px 64px;
+  }
+  .event-poster {
+    order: 2;
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+    transform: none;
+  }
+}
+@media (max-width: 360px) {
+  .topline-event span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .hero-stamp.hero-stamp-event b {
+    margin: 3px 0;
+    font-size: 32px;
+  }
+  .event-facts dd {
+    font-size: 20px;
+  }
+  .event-section .actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .event-section .btn {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+  .event-section .btn svg {
+    flex-shrink: 0;
+  }
+}
 .section {
   padding-block: 90px;
 }
@@ -391,8 +584,18 @@ p {
     padding: 0 20px;
     font-size: 10px;
   }
-  .topline span {
+  .topline-center {
     display: none;
+  }
+  .topline-has-event {
+    justify-content: center;
+  }
+  .topline-has-event .topline-side {
+    display: none;
+  }
+  .topline-has-event .topline-center {
+    display: inline;
+    white-space: nowrap;
   }
   .header-inner {
     height: 80px;

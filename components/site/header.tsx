@@ -9,8 +9,10 @@ import Image from 'next/image';
 import { Menu, X, ShoppingBag, Phone, ArrowUpRight } from 'lucide-react';
 import { Sheet, SheetContent, SheetTitle, SheetDescription, SheetClose } from '@/components/ui/sheet';
 import { navigation, restaurant } from '@/content/restaurant';
-import { useCart } from '@/components/cart/cart-provider';
-export function Header() {
+import { useCart, useRestaurantTime } from '@/components/cart/cart-provider';
+import { featuredEvent } from '@/content/event';
+import { eventIsVisible } from '@/lib/event';
+export function Header({ eventActive = false }: { eventActive?: boolean }) {
   const { locale, t } = useI18n();
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -18,12 +20,21 @@ export function Header() {
   const isCurrent = (href: string) =>
     path.replace(/\/$/, '') === localePath(href, locale).replace(/\/$/, '') ? 'page' : undefined;
   const close = () => setOpen(false);
+  const date = useRestaurantTime()?.date ?? null;
+  // The server decides for the first paint; the browser hides the link once the event has passed.
+  const event = eventActive && eventIsVisible(featuredEvent, date) ? featuredEvent : null;
   return (
     <>
-      <div className="topline">
-        {t('PIZZA & SALAD ')}
-        <span>{t('BUONA CUCINA, BELLA COMPAGNIA')}</span>
-        {t(' BAR & DINNER')}
+      <div className={event ? 'topline topline-has-event' : 'topline'}>
+        <span className="topline-side">{t('PIZZA & SALAD')}</span>
+        {event ?
+          <Link className="topline-center topline-event" href={'/#' + event.id}>
+            <span aria-hidden="true">✦</span>
+            {t(event.announcement)}
+            <span aria-hidden="true">✦</span>
+          </Link>
+        : <span className="topline-center">{t('BUONA CUCINA, BELLA COMPAGNIA')}</span>}
+        <span className="topline-side">{t('BAR & DINNER')}</span>
       </div>
       <header className="site-header">
         <div className="header-inner wrap">

@@ -7,6 +7,9 @@ import { Footer } from '@/components/site/footer';
 import { CartProvider } from '@/components/cart/cart-provider';
 import { MessagingTestProvider } from '@/components/messaging-test-provider';
 import { restaurant } from '@/content/restaurant';
+import { featuredEvent } from '@/content/event';
+import { eventIsVisible } from '@/lib/event';
+import { sofiaDateTime } from '@/lib/order';
 import '@fontsource/cormorant-garamond/cyrillic-500.css';
 import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/cormorant-garamond/cyrillic-500-italic.css';
@@ -90,7 +93,7 @@ export default function SiteDocument({ children, locale }: Readonly<{ children: 
         <LanguageProvider locale={locale}>
           <MessagingTestProvider>
             <CartProvider>
-              <Header />
+              <Header eventActive={eventIsVisible(featuredEvent, sofiaDateTime().date)} />
               {children}
               <Footer locale={locale} />
             </CartProvider>

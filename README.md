@@ -60,6 +60,7 @@ Cloudflare's local build tooling may generate ignored `dist/server/.dev.vars` fr
 | `public/images/menu/`                          | Dish photos managed through Pages CMS.                            |
 | `lib/menu-content.ts`                          | Content validation and euro-to-cent conversion.                   |
 | `content/restaurant.ts`, `content/gallery.ts`  | Business details, deployment address and gallery.                 |
+| `content/event.ts`                             | Home page event: poster, details and last day it is shown.        |
 | `components/pages/`                            | Shared page content.                                              |
 | `app/(bg)/`, `app/en/`                         | Bulgarian and English routes.                                     |
 | `i18n/`                                        | Translations and language switching.                              |
