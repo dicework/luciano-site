@@ -258,14 +258,14 @@
               "id": "33",
               "cmsId": "ba3736e2-2bc7-4bfe-b602-f42f02ee4669",
               "label": "33 см",
-              "price": "8.90",
+              "price": "8.10",
               "available": true
             },
             {
               "id": "50",
               "cmsId": "62ded520-c6bf-4c59-a9bb-67933f67f75f",
               "label": "50 см",
-              "price": "13.80",
+              "price": "21.80",
               "available": true
             }
           ],
