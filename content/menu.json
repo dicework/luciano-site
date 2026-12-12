@@ -331,7 +331,7 @@
               "id": "50",
               "cmsId": "d4688e29-23a3-4e4b-818a-ec4386f96395",
               "label": "50 см",
-              "price": "14.50",
+              "price": "20.50",
               "available": true
             }
           ],
@@ -364,7 +364,7 @@
               "id": "50",
               "cmsId": "92a608fd-8e92-4154-b880-f4f7c2f2f4ac",
               "label": "50 см",
-              "price": "15.50",
+              "price": "22.30",
               "available": true
             }
           ],
@@ -397,7 +397,7 @@
               "id": "50",
               "cmsId": "6a46869b-f150-4a1c-bc71-42dd5d75077f",
               "label": "50 см",
-              "price": "15.50",
+              "price": "21.30",
               "available": true
             }
           ],
@@ -430,7 +430,7 @@
               "id": "50",
               "cmsId": "bc399844-afad-4c0e-b39c-a6a342e9208c",
               "label": "50 см",
-              "price": "15.50",
+              "price": "23.40",
               "available": true
             }
           ],
@@ -439,72 +439,6 @@
           "tags": [
             "popular"
           ]
-        },
-        {
-          "id": "pizza-14",
-          "cmsId": "08bcc633-90c5-4e98-b14b-a0c46eac15ba",
-          "name": "Туна",
-          "description": "доматен сос, риба тон, лук, моцарела",
-          "image": "/images/menu/pizza-tuna.webp",
-          "variants": [
-            {
-              "id": "26",
-              "cmsId": "d5d2d0d9-02f4-4947-b4cf-1ac4c71dee0c",
-              "label": "26 см",
-              "price": "7.20",
-              "available": true
-            },
-            {
-              "id": "33",
-              "cmsId": "6521d5d6-6fb3-4a41-9dc1-06cf0d7ed161",
-              "label": "33 см",
-              "price": "8.20",
-              "available": true
-            },
-            {
-              "id": "50",
-              "cmsId": "5f384993-d6d0-4588-bb5a-87a3aea25021",
-              "label": "50 см",
-              "price": "14.30",
-              "available": true
-            }
-          ],
-          "available": true,
-          "featured": false,
-          "tags": []
-        },
-        {
-          "id": "pizza-15",
-          "cmsId": "3c12daba-179c-4268-9424-963b5f625c9f",
-          "name": "Фрути ди Маре",
-          "description": "доматен сос, морски дарове, моцарела",
-          "image": "/images/menu/pizza-frutti.webp",
-          "variants": [
-            {
-              "id": "26",
-              "cmsId": "1ad9a05b-dd79-4ce1-8d9e-f3d0b54d3c6b",
-              "label": "26 см",
-              "price": "7.40",
-              "available": true
-            },
-            {
-              "id": "33",
-              "cmsId": "260dc807-fce3-4acc-8019-4f960847be71",
-              "label": "33 см",
-              "price": "8.40",
-              "available": true
-            },
-            {
-              "id": "50",
-              "cmsId": "23896cf9-1d88-47f4-b8bd-489e53a674f6",
-              "label": "50 см",
-              "price": "15.50",
-              "available": true
-            }
-          ],
-          "available": true,
-          "featured": false,
-          "tags": []
         },
         {
           "id": "pizza-16",
@@ -531,7 +465,7 @@
               "id": "50",
               "cmsId": "d67af973-6ca2-4178-be04-3fb634c4d671",
               "label": "50 см",
-              "price": "14.30",
+              "price": "16.30",
               "available": true
             }
           ],
@@ -564,7 +498,7 @@
               "id": "50",
               "cmsId": "6dff3d28-dca4-42e3-855c-b59366f37157",
               "label": "50 см",
-              "price": "15.70",
+              "price": "23.40",
               "available": true
             }
           ],
