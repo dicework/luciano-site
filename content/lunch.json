@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "validFrom": "2026-11-23",
-  "validUntil": "2026-11-27",
+  "validFrom": "2026-12-14",
+  "validUntil": "2026-12-18",
   "weekdays": [
     "1",
     "2",
@@ -15,64 +15,52 @@
   },
   "items": [
     {
-      "cmsId": "3e3da101-c890-49aa-8bb0-9bafef67750a",
-      "name": "Крем супа от тиква",
-      "image": "/images/menu/mx1mkw2j-i3jjsdoa.jpg",
+      "cmsId": "42a086e2-e814-41e6-a8ba-2239522a242c",
+      "name": "ПИЛЕШКА СУПА",
+      "image": "/images/menu/eafb8de186607dfb1216293e.jpg",
       "variants": [
         {
-          "cmsId": "21dd1492-4bb5-4b24-94be-3675f5ddb9d3",
+          "cmsId": "55025620-41ca-4ad8-bb18-b8c7e6b40ad5",
           "label": "0,300",
           "price": "2,50",
           "available": true
         }
       ],
-      "available": false,
-      "featured": false
+      "available": true,
+      "featured": false,
+      "tags": []
     },
     {
-      "cmsId": "65225a5c-e264-4dbe-b971-c4820d22cff3",
-      "name": "Омлет по избор с гарнитура домати и краставици",
-      "image": "/images/menu/mx1mmq8j-4rx3ygif.jpg",
+      "cmsId": "a6df55f8-a477-4f8d-b850-c7b22c6d2321",
+      "name": "ПАСТА КОАТРО ФОРМАДЖИ",
+      "image": "/images/menu/e6ba6ee9ca8ae7df736fa2e5.jpg",
       "variants": [
         {
-          "cmsId": "70a53a4f-259d-43f0-98e2-9ea35835fe50",
+          "cmsId": "8cf0e314-6fcc-41af-90b1-eaf58cbf1a4a",
           "label": "0,400",
-          "price": "5,00",
-          "available": false
-        }
-      ],
-      "available": false,
-      "featured": false
-    },
-    {
-      "cmsId": "1f4dc7ca-93a3-4c8e-87d2-33908fb35f5f",
-      "name": "Хрупкави пилешки филенца с гарнитура домати и краставици +чеснов сос",
-      "image": "/images/menu/mx1mo0dj-kzkje08s.png",
-      "variants": [
-        {
-          "cmsId": "b630ffd3-0105-487c-8dd2-e18102b30679",
-          "label": "0,400",
-          "price": "6,80",
-          "available": false
+          "price": "4,70",
+          "available": true
         }
       ],
       "available": true,
-      "featured": false
+      "featured": false,
+      "tags": []
     },
     {
-      "cmsId": "4acbcd4a-dcc8-4240-98b6-89ca867f0e55",
-      "name": "Бисквитена торта ",
-      "image": "/images/menu/mx1mp3ty-r2kttyz9.jpg",
+      "cmsId": "ee003ca5-ab5d-43a2-96c5-61973d446242",
+      "name": "КАРТОФЕНА ЯХНИЯ СЪС СВИНСКО МЕСО",
+      "image": "/images/menu/b8e5a5ea07300a3c0ac2a4b5.jpg",
       "variants": [
         {
-          "cmsId": "5a84787c-82d4-47c2-b6d6-3341f84d4ef2",
-          "label": "0,200",
-          "price": "2,20",
-          "available": false
+          "cmsId": "2b74c91a-f8c8-4ba4-9994-b65cb5ec7c2b",
+          "label": "0,400",
+          "price": "4,50",
+          "available": true
         }
       ],
       "available": true,
-      "featured": false
+      "featured": false,
+      "tags": []
     }
   ]
 }
